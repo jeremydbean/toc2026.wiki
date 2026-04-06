@@ -13,8 +13,12 @@
 ### Playing the Game
 | Page | Description |
 |------|-------------|
+| [Newbie Guide](Newbie-Guide) | **Start here** — character creation, first steps, leveling, survival tips |
+| [Player Commands](Player-Commands) | Complete command reference organized by category |
+| [Classes and Races](Classes-and-Races) | All 6 classes and 5 races with stats, skills, and recommendations |
 | [Game Mechanics](Game-Mechanics) | Heated gear, pyrotechnics, seasonal system, combat mechanics |
 | [Immortal Commands](Immortal-Commands) | All immortal-only commands with syntax and examples |
+| [Troubleshooting](Troubleshooting) | Build errors, connection issues, crash diagnosis, common problems |
 
 ### Building Areas
 | Page | Description |
