@@ -18,6 +18,8 @@ Complete reference for all immortal-only commands in Times of Chaos. Commands ar
 
 ---
 
+
+> **Building the world in game** -- BUILD, ANEW, ALIST/ASTAT, MCREATE/OCREATE, SET MOB/OBJ/ROOM, MSHOW/OSHOW/RSHOW, PLACE/UNPLACE/RESETS, RLINK, ASAVE/RSAVE -- has its own page: [In-Game Building](In-Game-Building).
 ## Quick Reference Table
 
 ### Base Immortal (IM)

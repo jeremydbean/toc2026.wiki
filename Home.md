@@ -23,6 +23,7 @@
 ### Building Areas
 | Page | Description |
 |------|-------------|
+| [In-Game Building](In-Game-Building) | **Build from inside the game**: the BUILD wizard, ANEW, rooms and exits, SET MOB/OBJ, MSHOW/OSHOW/RSHOW, resets and shops, ASAVE |
 | [Area Building Guide](area-building-guide) | **Comprehensive reference** — every section, flag, value, and option for `.are` files |
 | [#AREA Section](AREAS) | `#AREA` header format |
 | [#HELPS Section](HELPS) | Help file format |
